@@ -1,0 +1,13 @@
+failure_reason,description,applicable_status,recommended_action
+BANK_TIMEOUT,Bank server did not respond in time,FAILED,Retry after 30 minutes or contact bank
+NETWORK_ERROR,Network connectivity issue during transaction,FAILED,Check internet connection and retry
+LIMIT_EXCEEDED,Transaction limit exceeded for the day/period,FAILED,Upgrade limit or try next day
+INSUFFICIENT_BALANCE,Account balance insufficient for transaction,FAILED,Add funds and retry
+UPI_PIN_INCORRECT,Wrong UPI PIN entered,FAILED,Reset UPI PIN via banking app
+MERCHANT_DELAY,Merchant payment gateway delayed,PENDING,Wait 24 hours; raise complaint if unresolved
+FRAUD_CHECK_FAILED,Transaction flagged by fraud detection system,FAILED,Contact bank fraud team
+ACCOUNT_BLOCKED,Sender or receiver account is blocked,FAILED,Contact customer support to unblock
+INVALID_ACCOUNT,Receiver account number is invalid or closed,FAILED,Verify beneficiary details and retry
+DUPLICATE_REQUEST,Duplicate transaction detected by system,FAILED,Check transaction history before retrying
+BANK_PROCESSING,Bank is processing the transaction,PENDING,Wait for bank processing; usually 2-4 hours
+NONE,No failure; transaction successful,SUCCESS,N/A
